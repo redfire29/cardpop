@@ -1,0 +1,31 @@
+{
+  "name": "cardpop",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@11.1.1",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check && vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@astrojs/vue": "^7.1.6",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.14",
+    "gifenc": "^1.0.3",
+    "idb": "^8.0.4",
+    "lucide-vue-next": "^1.0.0",
+    "mp4-muxer": "^5.2.2",
+    "tailwindcss": "^4.3.5",
+    "three": "^0.187.0",
+    "vue": "^3.5.46"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/three": "^0.187.0",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.3.14"
+  }
+}

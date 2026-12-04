@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #F7F6F3;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #EFECE6;
+  --color-surface-hover: #E7E3DA;
+  --color-line: #E4E0D8;
+  --color-line-strong: #CEC8BC;
+  --color-ink: #262522;
+  --color-ink-muted: #6E6A63;
+  --color-ink-subtle: #9A958C;
+  --color-accent: #B85C47;
+
+  --font-sans: "Plus Jakarta Sans", "Noto Sans TC", "Noto Sans JP", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+}
+
+/* 極簡扁平細滑桿 */
+input[type="range"].muji-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  background: var(--color-line);
+  border-radius: 9999px;
+  outline: none;
+}
+
+input[type="range"].muji-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: var(--color-surface);
+  border: 1.5px solid var(--color-ink);
+  cursor: pointer;
+  transition: transform 0.12s ease, background-color 0.15s ease;
+}
+
+input[type="range"].muji-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+  background: var(--color-ink);
+}
+
+input[type="range"].muji-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: var(--color-surface);
+  border: 1.5px solid var(--color-ink);
+  cursor: pointer;
+}
+
+/* 極細低調捲軸 */
+.muji-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.muji-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.muji-scroll::-webkit-scrollbar-thumb {
+  background: var(--color-line-strong);
+  border-radius: 9999px;
+}
+
+.muji-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--color-ink-subtle);
+}

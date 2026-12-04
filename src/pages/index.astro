@@ -1,0 +1,22 @@
+---
+import Layout from '../layouts/Layout.astro';
+import CardStudio from '../components/CardStudio.vue';
+---
+
+<Layout>
+  <CardStudio client:only="vue">
+    <div
+      slot="fallback"
+      class="min-h-screen flex flex-col items-center justify-center gap-3 p-6 text-center"
+    >
+      <div
+        class="w-14 h-20 rounded-xl bg-surface border border-line flex items-center justify-center animate-pulse"
+      >
+        <div class="w-8 h-10 rounded border border-line-strong bg-paper" />
+      </div>
+      <p class="text-sm font-medium text-ink-muted tracking-wide">
+        正在載入 3D 卡片工作台…
+      </p>
+    </div>
+  </CardStudio>
+</Layout>
